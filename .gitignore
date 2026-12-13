@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# VS Code
+.vscode
+
+# Visual Studio
+.vs/
+*.user
+*.Studio
+
+# MonoGame stuff
+*/obj/
+Content/bin/
+Content/obj/
+
+# Publish output
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db
